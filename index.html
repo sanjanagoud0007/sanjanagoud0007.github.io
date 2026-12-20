@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sanjana Goud — Software Developer</title>
+  <meta name="description" content="Sanjana Goud — final-year B.Tech IT student building full-stack and Generative AI applications." />
+  <link rel="canonical" href="https://sanjanagoud0007.github.io/" />
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png" />
+  <link rel="apple-touch-icon" href="assets/favicon.png" />
+  <meta name="theme-color" content="#FDEFDD" />
+
+  <!-- Link previews (LinkedIn, WhatsApp, X) -->
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://sanjanagoud0007.github.io/" />
+  <meta property="og:title" content="Sanjana Goud — Software Developer" />
+  <meta property="og:description" content="Full-stack and Generative AI apps, built and shipped. Java · Python · MERN · RAG." />
+  <meta property="og:image" content="https://sanjanagoud0007.github.io/assets/og.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta name="twitter:card" content="summary_large_image" />
+
+  <link rel="preload" href="assets/fonts/instrument-serif-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="assets/fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="nav">
+    <a class="logo" href="#top">Sanjana<span>.</span></a>
+    <nav>
+      <a href="#work">Work</a>
+      <a href="#skills">Skills</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="hero-text">
+        <p class="eyebrow"><span class="dot"></span> Open to SDE roles · Class of 2027</p>
+        <h1>Hi, I'm <em>Sanjana.</em></h1>
+        <p class="tagline"><em>I build things</em> — full-stack apps and <br />Generative&nbsp;AI products that people actually use.</p>
+        <p class="sub">B.Tech IT student at Anurag University, Hyderabad. Java · Python · MERN · RAG.</p>
+        <div class="cta">
+          <a class="btn primary" href="#work">See my work →</a>
+          <a class="btn ghost" href="assets/Sanjana_Goud_Resume.pdf" target="_blank" rel="noopener">Résumé</a>
+        </div>
+      </div>
+
+      <div class="hero-art">
+        <div class="glow"></div>
+        <div class="character" id="character" aria-label="Illustrated portrait of Sanjana that turns to follow your cursor" role="img">
+          <img src="assets/poses/0-up-left.webp" alt="" data-pose="0" />
+          <img src="assets/poses/1-up.webp" alt="" data-pose="1" />
+          <img src="assets/poses/2-up-right.webp" alt="" data-pose="2" />
+          <img src="assets/poses/3-left.webp" alt="" data-pose="3" />
+          <img src="assets/poses/4-center.webp" alt="" data-pose="4" class="on" />
+          <img src="assets/poses/5-right.webp" alt="" data-pose="5" />
+          <img src="assets/poses/6-down-left.webp" alt="" data-pose="6" />
+          <img src="assets/poses/7-down.webp" alt="" data-pose="7" />
+          <img src="assets/poses/8-down-right.webp" alt="" data-pose="8" />
+        </div>
+        <p class="hint">move your cursor — she'll look</p>
+      </div>
+    </section>
+
+    <!-- ================= WORK ================= -->
+    <section class="section" id="work">
+      <div class="section-head reveal">
+        <p class="kicker">01 — Selected work</p>
+        <h2>Things I've <em>built.</em></h2>
+        <p class="lede">Full-stack and GenAI projects: designed, coded and deployed end to end.</p>
+      </div>
+
+      <div class="projects">
+        <!-- Project 1 -->
+        <article class="card reveal">
+          <div class="card-top">
+            <span class="num">01</span>
+            <span class="tag">Team project · GenAI</span>
+          </div>
+          <h3>AI-Powered <em>Farmer Advisory</em></h3>
+          <p class="problem">Farm advice that works in 6 Indian languages, for farmers who may not read or type comfortably.</p>
+          <ul>
+            <li>Pest diagnosis from a crop photo using <b>Llama Vision</b></li>
+            <li>Voice questions transcribed with <b>Whisper</b></li>
+            <li><b>RAG</b> pipeline pulling live weather and market data into answers</li>
+            <li>Firebase Auth for access; data in MongoDB</li>
+          </ul>
+          <div class="chips"><span>React</span><span>Node.js</span><span>MongoDB</span><span>Llama Vision</span><span>Whisper</span><span>RAG</span></div>
+          <div class="links">
+            <a href="https://agri-unified-1.onrender.com" target="_blank" rel="noopener">Live demo ↗</a>
+            <a href="https://github.com/bigghosslentilocsta/Agri-Unified" target="_blank" rel="noopener">Code ↗</a>
+          </div>
+        </article>
+
+        <!-- Project 2 -->
+        <article class="card reveal">
+          <div class="card-top">
+            <span class="num">02</span>
+            <span class="tag">Solo · MERN</span>
+          </div>
+          <h3>Exam <em>Proctoring</em> Dashboard</h3>
+          <p class="problem">Online exams with no way to spot malpractice: examiners needed eyes on every student.</p>
+          <ul>
+            <li>Student, proctor and admin dashboards with <b>JWT + role-based access</b></li>
+            <li>Live webcam monitoring and <b>tab-switch / fullscreen tracking</b> that flag suspects</li>
+            <li>Auto-submit on time-out; analytics for proctors and admins</li>
+            <li>OTP password reset and <b>Nodemailer</b> email notifications</li>
+          </ul>
+          <div class="chips"><span>MongoDB</span><span>Express</span><span>React</span><span>Node.js</span><span>JWT</span><span>RBAC</span><span>Nodemailer</span></div>
+          <div class="links">
+            <a href="https://exam-proctoring-dashboard.vercel.app" target="_blank" rel="noopener">Live demo ↗</a>
+            <a href="https://github.com/sanjanagoud0007/Exam-proctoring-dashboard" target="_blank" rel="noopener">Code ↗</a>
+          </div>
+        </article>
+
+        <!-- Project 3 -->
+        <article class="card reveal">
+          <div class="card-top">
+            <span class="num">03</span>
+            <span class="tag">Team project · Real-time</span>
+          </div>
+          <h3>Task <em>Management</em> App</h3>
+          <p class="problem">A Trello-style board where a whole team edits the same board at once.</p>
+          <ul>
+            <li>Nested <b>Boards → Lists → Cards</b> data model in MongoDB</li>
+            <li>Drag-and-drop reordering with <b>DnD Kit</b></li>
+            <li>Real-time multi-user sync over <b>Socket.io</b></li>
+            <li>Frontend on Vercel, backend on Render</li>
+          </ul>
+          <div class="chips"><span>React</span><span>Node.js</span><span>MongoDB</span><span>Socket.io</span><span>DnD Kit</span></div>
+          <div class="links">
+            <a href="https://task-management-app-indol-alpha.vercel.app" target="_blank" rel="noopener">Live demo ↗</a>
+            <a href="https://github.com/Abhijith-Sura/Task-Management-App" target="_blank" rel="noopener">Code ↗</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ================= SKILLS ================= -->
+    <section class="section" id="skills">
+      <div class="section-head reveal">
+        <p class="kicker">02 — Toolkit</p>
+        <h2>What I <em>work with.</em></h2>
+        <p class="lede">Strong CS fundamentals underneath, a practical stack on top.</p>
+      </div>
+
+      <div class="skills">
+        <div class="skill-group reveal">
+          <h4>Languages</h4>
+          <div class="chips lg"><span>Java</span><span>Python</span><span>JavaScript</span><span>C</span><span>SQL</span></div>
+        </div>
+        <div class="skill-group reveal">
+          <h4>Backend</h4>
+          <div class="chips lg"><span>Node.js</span><span>Express.js</span><span>REST APIs</span><span>JWT Auth</span><span>RBAC</span><span>Socket.io</span></div>
+        </div>
+        <div class="skill-group reveal">
+          <h4>Frontend</h4>
+          <div class="chips lg"><span>React.js</span><span>HTML5</span><span>CSS3</span><span>MERN Stack</span></div>
+        </div>
+        <div class="skill-group reveal">
+          <h4>Databases</h4>
+          <div class="chips lg"><span>MySQL</span><span>MongoDB</span><span>MongoDB Atlas</span><span>Firebase</span></div>
+        </div>
+        <div class="skill-group reveal">
+          <h4>Generative AI</h4>
+          <div class="chips lg"><span>LLM Integration</span><span>RAG</span><span>Llama Vision</span><span>Whisper</span></div>
+        </div>
+        <div class="skill-group reveal">
+          <h4>Cloud &amp; Tools</h4>
+          <div class="chips lg"><span>Git &amp; GitHub</span><span>GitHub Actions</span><span>Linux</span><span>Vercel</span><span>Render</span><span>AWS</span><span>Azure</span></div>
+        </div>
+        <div class="skill-group wide reveal">
+          <h4>CS Fundamentals</h4>
+          <div class="chips lg"><span>Data Structures</span><span>OOP</span><span>Operating Systems</span><span>Computer Networks</span><span>SDLC</span><span>Agile</span><span>Testing</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= CREDENTIALS ================= -->
+    <section class="section" id="credentials">
+      <div class="section-head reveal">
+        <p class="kicker">03 — Credentials</p>
+        <h2>Certified &amp; <em>involved.</em></h2>
+      </div>
+
+      <div class="creds">
+        <div class="cert-list reveal">
+          <h4>Certifications</h4>
+          <a class="cert" href="https://github.com/sanjanagoud0007/certificates/blob/main/AWS_SimuLearn_Cloud_Practitioner.pdf" target="_blank" rel="noopener">
+            <span class="issuer">AWS</span><span class="name">SimuLearn: Cloud Practitioner</span><span class="yr">2025</span><span class="arrow">↗</span>
+          </a>
+          <a class="cert" href="https://github.com/sanjanagoud0007/certificates/blob/main/Deloitte_Data_Analytics_Job_Simulation.pdf" target="_blank" rel="noopener">
+            <span class="issuer">Deloitte · Forage</span><span class="name">Data Analytics Job Simulation</span><span class="yr">2026</span><span class="arrow">↗</span>
+          </a>
+          <a class="cert" href="https://github.com/sanjanagoud0007/certificates/blob/main/Cisco_CCNA_Introduction_to_Networks.pdf" target="_blank" rel="noopener">
+            <span class="issuer">Cisco</span><span class="name">CCNA: Introduction to Networks</span><span class="yr">2026</span><span class="arrow">↗</span>
+          </a>
+          <a class="cert" href="https://www.credly.com/go/bfXSnnan" target="_blank" rel="noopener">
+            <span class="issuer">Cisco</span><span class="name">Networking Basics</span><span class="yr">2024</span><span class="arrow">↗</span>
+          </a>
+          <a class="cert" href="https://www.credly.com/go/oxuOuqkL" target="_blank" rel="noopener">
+            <span class="issuer">Cisco</span><span class="name">Data Analytics Essentials</span><span class="yr">2024</span><span class="arrow">↗</span>
+          </a>
+          <div class="cert multi">
+            <span class="issuer">Infosys Springboard</span>
+            <span class="name">
+              <a href="https://github.com/sanjanagoud0007/certificates/blob/main/Infosys_Java_for_Beginners.pdf" target="_blank" rel="noopener">Java</a> ·
+              <a href="https://github.com/sanjanagoud0007/certificates/blob/main/Infosys_Learning_Python.pdf" target="_blank" rel="noopener">Python</a> ·
+              <a href="https://github.com/sanjanagoud0007/certificates/blob/main/Infosys_Programming_in_C.pdf" target="_blank" rel="noopener">C</a>
+            </span>
+            <span class="yr">2024</span><span class="arrow"></span>
+          </div>
+        </div>
+
+        <div class="lead-list reveal">
+          <h4>Leadership</h4>
+          <div class="lead">
+            <p class="role">Vice President <span>(former)</span></p>
+            <p class="org">Computer Society of India (CSI) · IT Department, Anurag University</p>
+          </div>
+          <div class="lead">
+            <p class="role">Brand Ambassador · NEP Saarthi</p>
+            <p class="org">Representing the IT branch · since Jan 2024</p>
+          </div>
+          <div class="lead langs">
+            <p class="role">Languages</p>
+            <p class="org">English · Telugu · Hindi · Marathi</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= ABOUT ================= -->
+    <section class="section" id="about">
+      <div class="about">
+        <div class="about-text reveal">
+          <p class="kicker">04 — About</p>
+          <h2>A bit <em>about me.</em></h2>
+          <p class="bio">I'm a final-year Information Technology student at Anurag University, Hyderabad, and I like turning ideas into
+            products people can actually click on.</p>
+          <p class="bio">Most of my work sits where <b>full-stack engineering</b> meets <b>Generative AI</b>: REST APIs with proper
+            auth, real-time features over WebSockets, and LLM pipelines that pull in live data. I care about getting the
+            fundamentals right (data structures, OOP, operating systems, networks) because that's what keeps the rest from breaking.</p>
+          <p class="bio">I'm looking for a <b>Software Development Engineer</b> role where I can ship, learn fast and work with a good team.</p>
+        </div>
+
+        <div class="facts reveal">
+          <div class="fact">
+            <span class="label">Education</span>
+            <p class="v">B.Tech, Information Technology</p>
+            <p class="s">Anurag University, Hyderabad · 2023 – 2027</p>
+            <p class="big">8.54 <span>/ 10 CGPA</span></p>
+          </div>
+          <div class="fact">
+            <span class="label">Based in</span>
+            <p class="v">Hyderabad, India</p>
+          </div>
+          <div class="fact">
+            <span class="label">Looking for</span>
+            <p class="v">SDE roles · Class of 2027</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= CONTACT ================= -->
+    <section class="section contact" id="contact">
+      <div class="contact-box reveal">
+        <p class="kicker">05 — Contact</p>
+        <h2>Let's <em>build something.</em></h2>
+        <p class="lede">Hiring, collaborating, or just want to talk tech? My inbox is open.</p>
+        <a class="mail" href="mailto:sanjanagoud0007@gmail.com">sanjanagoud0007@gmail.com</a>
+        <div class="socials">
+          <a href="https://www.linkedin.com/in/akkalagari-sanjana-rajender-goud-962671317/" target="_blank" rel="noopener">LinkedIn ↗</a>
+          <a href="https://github.com/sanjanagoud0007" target="_blank" rel="noopener">GitHub ↗</a>
+          <a href="assets/Sanjana_Goud_Resume.pdf" target="_blank" rel="noopener">Résumé (PDF) ↗</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>© 2026 Akkalagari Sanjana Rajender Goud</p>
+    <p class="made"><em>Built with HTML, CSS &amp; vanilla JS</em> · <a href="#top">Back to top ↑</a></p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
